@@ -1,11 +1,11 @@
 {
-  "version": "337.1.24",
+  "version": "337.3.10",
   "notes": "Atualiza\u00e7\u00e3o do Kaderno para Windows.",
-  "pub_date": "2026-12-03T01:24:00Z",
+  "pub_date": "2026-12-03T03:10:00Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/luisfelipesena/homebrew-kaderno/releases/download/windows-20261203T012400Z-hf.0/Kaderno_337.1.24_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc05PaTZvSDl4NkxtZEJJakhVQzhseU14dm1tU25DM1RhMXJMMXozMWhNZWJrNytaQ3BCaE9EUGcvd1VpMGpzNkNZWjN5VzF1VWNIdkFKc3pLSFg2dGt4VWk0YVV1K2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjYxNjQxCWZpbGU6S2FkZXJub18zMzcuMS4yNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MzM3LjEuMjQKQkVmN2NyTnhXSDdCMGZqSWNqYlNVM0pCbGNkQXFXWUQ4S21aUnpPazFtekM5bThQdTQ0VVloRE4waU5YZm5NeHR1MEZRYldtWTVxZzlNaThMOEVRQ3c9PQo="
+      "url": "https://github.com/luisfelipesena/homebrew-kaderno/releases/download/windows-20261203T031000Z-hf.0/Kaderno_337.3.10_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRc05PaTZvSDl4NkcyNmp5bHZiK0FHaXZEYW5vWW5JVVUwN0E4THVSS2lUek1UU2xoOWNwTmJyUzJEWXlCRmdNY00vWlhwaDJia2plTUkzZVFTZW9MZktQRGlOMG85bUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjY4ODg0CWZpbGU6S2FkZXJub18zMzcuMy4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MzM3LjMuMTAKMVlUYm9ackxZbjZiQ1lkWk13a0poN1FKa2FxUm1ZeWJISzgxVmU5aDFzRVBRelJhdFVPZDZGRGJ5RDhHd2hmMFZNaTB1S2FudTMwOW81eGZtd1ZJRHc9PQo="
     }
   }
 }
