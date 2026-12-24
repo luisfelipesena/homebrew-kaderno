@@ -1,8 +1,8 @@
 cask "kaderno" do
-  version "2026.12.24-358.6.6"
-  sha256 "e8f18aef6a3cd4b4e38291a24ff02ef71e26446249d14cf86d6d45b27e5613f9"
+  version "2026.12.24-358.7.35"
+  sha256 "ed872e0c518430173591b01e7d03ad1f38f51796db3f5ed8c903277243d07203"
 
-  url "https://github.com/luisfelipesena/homebrew-kaderno/releases/download/20261224T060600Z-hf.0/Kaderno-20261224T060600Z-hf.0.dmg"
+  url "https://github.com/luisfelipesena/homebrew-kaderno/releases/download/20261224T073500Z-hf.0/Kaderno-20261224T073500Z-hf.0.dmg"
   name "Kaderno"
   desc "Local-first notebook with connected memory"
   homepage "https://kaderno.app"
