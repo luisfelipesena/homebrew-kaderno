@@ -4,6 +4,13 @@
     <title>Kaderno updates</title>
     <item>
       <title>Kaderno 2026.12.24</title>
+      <sparkle:version>358.21.24</sparkle:version>
+      <sparkle:shortVersionString>2026.12.24</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/luisfelipesena/homebrew-kaderno/releases/download/20261224T212400Z-hf.0/Kaderno-20261224T212400Z-hf.0.dmg" length="199302125" type="application/octet-stream" sparkle:edSignature="w2oMgk1Nm0NNTY7cbGyTdVH4rJN7u+dxgfrPrXLxtk7KztBwXMPwXVm0s3Ik5xa1e+nPXb62J+AONpCjci5wDw==" />
+    </item>
+    <item>
+      <title>Kaderno 2026.12.24</title>
       <sparkle:version>358.20.1</sparkle:version>
       <sparkle:shortVersionString>2026.12.24</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
